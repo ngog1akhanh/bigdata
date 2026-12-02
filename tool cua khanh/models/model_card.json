@@ -1,0 +1,62 @@
+{
+  "target": "temp_mean ngày mai (°C)",
+  "features": [
+    "t_lag0",
+    "t_lag1",
+    "t_lag2",
+    "t_lag7",
+    "tmax_lag0",
+    "tmin_lag0",
+    "t_roll3",
+    "t_roll7",
+    "t_roll30",
+    "dew_lag0",
+    "rh_lag0",
+    "wind_lag0",
+    "slp_lag0",
+    "slp_diff1",
+    "rain_lag1",
+    "doy_sin",
+    "doy_cos",
+    "month",
+    "clim_t",
+    "anom_lag0",
+    "lat",
+    "lon",
+    "elevation"
+  ],
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_iter": 600,
+    "max_leaf_nodes": 31
+  },
+  "train": "target_date 2016–2023 (train + validation)",
+  "test": "2024–2025",
+  "test_metrics": {
+    "Persistence": {
+      "MAE": 0.745,
+      "RMSE": 1.012,
+      "R2": 0.849,
+      "skill_vs_persistence_%": 0.0
+    },
+    "Climatology": {
+      "MAE": 1.033,
+      "RMSE": 1.399,
+      "R2": 0.711,
+      "skill_vs_persistence_%": -38.724
+    },
+    "Ridge": {
+      "MAE": 0.702,
+      "RMSE": 0.928,
+      "R2": 0.873,
+      "skill_vs_persistence_%": 5.72
+    },
+    "HistGradientBoosting": {
+      "MAE": 0.671,
+      "RMSE": 0.883,
+      "R2": 0.885,
+      "skill_vs_persistence_%": 9.833
+    }
+  },
+  "sklearn_version": "1.9.1"
+}

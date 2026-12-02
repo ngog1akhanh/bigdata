@@ -1,0 +1,109 @@
+{
+  "overall_test_error": {
+    "n_test_rows": 74293,
+    "mae_hgb": 0.671,
+    "mae_persistence": 0.745,
+    "skill_vs_persistence_%": 9.83,
+    "bias_c": -0.041,
+    "pct_within_1c": 78.3,
+    "pct_within_2c": 96.9
+  },
+  "bootstrap_ci": [
+    {
+      "phuong_phap": "Khối theo ngày toàn vùng (1 ngày × 103 trạm)",
+      "block_size_days": 1,
+      "n_iterations": 5000,
+      "skill_mean_%": 9.826,
+      "skill_std_%": 0.45,
+      "ci95_low_%": 8.944,
+      "ci95_high_%": 10.701,
+      "mae_hgb_mean": 0.6713,
+      "p_beat_persistence": 1.0
+    },
+    {
+      "phuong_phap": "Khối trượt 7 ngày liên tiếp (bảo toàn tự tương quan tuần)",
+      "block_size_days": 7,
+      "n_iterations": 5000,
+      "skill_mean_%": 9.832,
+      "skill_std_%": 0.702,
+      "ci95_low_%": 8.397,
+      "ci95_high_%": 11.144,
+      "mae_hgb_mean": 0.6726,
+      "p_beat_persistence": 1.0
+    }
+  ],
+  "horizon_1_7": [
+    {
+      "horizon_day": 1,
+      "n_test": 74293,
+      "hgb_mae": 0.67,
+      "hgb_rmse": 0.882,
+      "hgb_r2": 0.885,
+      "persistence_mae": 0.745,
+      "climatology_mae": 1.033,
+      "skill_vs_persistence_%": 9.98
+    },
+    {
+      "horizon_day": 2,
+      "n_test": 73997,
+      "hgb_mae": 0.831,
+      "hgb_rmse": 1.12,
+      "hgb_r2": 0.815,
+      "persistence_mae": 0.978,
+      "climatology_mae": 1.033,
+      "skill_vs_persistence_%": 15.01
+    },
+    {
+      "horizon_day": 3,
+      "n_test": 73862,
+      "hgb_mae": 0.897,
+      "hgb_rmse": 1.225,
+      "hgb_r2": 0.779,
+      "persistence_mae": 1.091,
+      "climatology_mae": 1.033,
+      "skill_vs_persistence_%": 17.79
+    },
+    {
+      "horizon_day": 4,
+      "n_test": 73750,
+      "hgb_mae": 0.923,
+      "hgb_rmse": 1.264,
+      "hgb_r2": 0.765,
+      "persistence_mae": 1.158,
+      "climatology_mae": 1.033,
+      "skill_vs_persistence_%": 20.27
+    },
+    {
+      "horizon_day": 5,
+      "n_test": 73662,
+      "hgb_mae": 0.937,
+      "hgb_rmse": 1.284,
+      "hgb_r2": 0.758,
+      "persistence_mae": 1.204,
+      "climatology_mae": 1.033,
+      "skill_vs_persistence_%": 22.16
+    },
+    {
+      "horizon_day": 6,
+      "n_test": 73659,
+      "hgb_mae": 0.945,
+      "hgb_rmse": 1.301,
+      "hgb_r2": 0.751,
+      "persistence_mae": 1.231,
+      "climatology_mae": 1.034,
+      "skill_vs_persistence_%": 23.29
+    },
+    {
+      "horizon_day": 7,
+      "n_test": 73661,
+      "hgb_mae": 0.953,
+      "hgb_rmse": 1.317,
+      "hgb_r2": 0.745,
+      "persistence_mae": 1.245,
+      "climatology_mae": 1.034,
+      "skill_vs_persistence_%": 23.44
+    }
+  ],
+  "anomaly_alert_count": 200,
+  "anomaly_threshold_c": 2.0
+}

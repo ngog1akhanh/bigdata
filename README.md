@@ -1,2 +1,0 @@
-# bigdata
-nhom 1 

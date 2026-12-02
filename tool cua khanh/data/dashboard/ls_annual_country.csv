@@ -1,0 +1,101 @@
+country,country_en,year,temp_mean,temp_max,n_stations,temp_mean_vs_10y
+Brunei,Brunei,2016,28.25,32.14,1,0.37
+Brunei,Brunei,2017,27.69,31.68,1,-0.2
+Brunei,Brunei,2018,27.93,32.06,1,0.05
+Brunei,Brunei,2019,28.17,32.09,1,0.29
+Brunei,Brunei,2020,28.03,31.9,1,0.14
+Brunei,Brunei,2021,27.55,31.51,1,-0.33
+Brunei,Brunei,2022,27.45,31.46,1,-0.43
+Brunei,Brunei,2023,27.95,32.13,1,0.07
+Brunei,Brunei,2024,28.16,32.25,1,0.27
+Brunei,Brunei,2025,27.65,31.68,1,-0.23
+Campuchia,Cambodia,2016,29.13,34.31,1,0.46
+Campuchia,Cambodia,2017,28.37,33.18,1,-0.3
+Campuchia,Cambodia,2018,28.39,33.22,1,-0.28
+Campuchia,Cambodia,2019,29.07,34.2,1,0.4
+Campuchia,Cambodia,2020,28.84,33.85,1,0.17
+Campuchia,Cambodia,2021,28.3,33.2,1,-0.37
+Campuchia,Cambodia,2022,28.17,32.92,1,-0.5
+Campuchia,Cambodia,2023,29.03,33.88,1,0.36
+Campuchia,Cambodia,2024,29.33,34.58,1,0.67
+Campuchia,Cambodia,2025,28.06,33.45,1,-0.61
+Indonesia,Indonesia,2016,27.46,31.43,18,0.17
+Indonesia,Indonesia,2017,27.12,31.03,18,-0.16
+Indonesia,Indonesia,2018,27.17,31.09,18,-0.12
+Indonesia,Indonesia,2019,27.26,31.25,18,-0.03
+Indonesia,Indonesia,2020,27.34,31.22,18,0.06
+Indonesia,Indonesia,2021,27.15,31.11,18,-0.14
+Indonesia,Indonesia,2022,27.07,31.08,18,-0.22
+Indonesia,Indonesia,2023,27.38,31.42,18,0.09
+Indonesia,Indonesia,2024,27.64,31.58,18,0.35
+Indonesia,Indonesia,2025,27.28,31.38,18,-0.01
+Lào,Laos,2016,27.76,32.65,3,0.1
+Lào,Laos,2017,27.39,32.03,3,-0.27
+Lào,Laos,2018,27.09,31.78,2,-0.57
+Lào,Laos,2019,28.21,33.22,3,0.55
+Lào,Laos,2020,27.96,32.92,3,0.3
+Lào,Laos,2021,27.54,32.53,3,-0.12
+Lào,Laos,2022,27.27,32.13,3,-0.39
+Lào,Laos,2023,28.02,33.07,3,0.36
+Lào,Laos,2024,28.27,33.33,3,0.61
+Lào,Laos,2025,27.09,32.25,3,-0.57
+Malaysia,Malaysia,2016,27.95,32.21,23,0.32
+Malaysia,Malaysia,2017,27.43,31.6,23,-0.2
+Malaysia,Malaysia,2018,27.49,31.79,23,-0.14
+Malaysia,Malaysia,2019,27.8,32.17,23,0.17
+Malaysia,Malaysia,2020,27.67,31.87,23,0.04
+Malaysia,Malaysia,2021,27.37,31.62,23,-0.26
+Malaysia,Malaysia,2022,27.31,31.53,23,-0.31
+Malaysia,Malaysia,2023,27.66,31.9,23,0.04
+Malaysia,Malaysia,2024,28.08,32.26,23,0.45
+Malaysia,Malaysia,2025,27.5,31.7,23,-0.13
+Philippines,Philippines,2016,27.55,31.23,17,0.14
+Philippines,Philippines,2017,27.17,30.79,17,-0.23
+Philippines,Philippines,2018,27.27,30.91,17,-0.14
+Philippines,Philippines,2019,27.35,31.11,17,-0.05
+Philippines,Philippines,2020,27.52,31.21,17,0.11
+Philippines,Philippines,2021,27.3,30.86,17,-0.11
+Philippines,Philippines,2022,27.22,30.62,14,-0.18
+Philippines,Philippines,2023,27.5,31.07,17,0.1
+Philippines,Philippines,2024,27.77,31.38,17,0.37
+Philippines,Philippines,2025,27.38,30.9,17,-0.02
+Singapore,Singapore,2016,28.9,32.32,3,0.67
+Singapore,Singapore,2017,28.26,31.69,3,0.03
+Singapore,Singapore,2018,28.14,31.67,3,-0.09
+Singapore,Singapore,2019,28.66,32.17,3,0.43
+Singapore,Singapore,2020,28.22,31.67,3,-0.01
+Singapore,Singapore,2021,27.82,31.46,3,-0.41
+Singapore,Singapore,2022,27.74,31.4,3,-0.49
+Singapore,Singapore,2023,28.07,31.64,3,-0.16
+Singapore,Singapore,2024,28.42,31.97,3,0.19
+Singapore,Singapore,2025,28.06,31.67,3,-0.17
+Thái Lan,Thailand,2016,27.6,32.69,16,0.19
+Thái Lan,Thailand,2017,27.14,32.02,16,-0.28
+Thái Lan,Thailand,2018,27.14,32.23,16,-0.27
+Thái Lan,Thailand,2019,27.69,33.12,16,0.28
+Thái Lan,Thailand,2020,27.63,32.97,16,0.21
+Thái Lan,Thailand,2021,27.15,32.24,16,-0.27
+Thái Lan,Thailand,2022,27.08,32.02,16,-0.33
+Thái Lan,Thailand,2023,27.65,32.81,16,0.23
+Thái Lan,Thailand,2024,27.99,33.25,16,0.57
+Thái Lan,Thailand,2025,27.08,32.27,16,-0.34
+Việt Nam,Vietnam,2016,26.11,29.47,21,-0.05
+Việt Nam,Vietnam,2017,25.91,29.13,21,-0.25
+Việt Nam,Vietnam,2018,25.98,29.32,21,-0.18
+Việt Nam,Vietnam,2019,26.67,30.16,21,0.51
+Việt Nam,Vietnam,2020,26.36,29.64,21,0.2
+Việt Nam,Vietnam,2021,26.01,29.31,21,-0.15
+Việt Nam,Vietnam,2022,25.74,29.01,21,-0.42
+Việt Nam,Vietnam,2023,26.37,29.69,21,0.21
+Việt Nam,Vietnam,2024,26.61,29.84,21,0.45
+Việt Nam,Vietnam,2025,25.84,29.05,21,-0.32
+Toàn vùng,Southeast Asia,2016,27.4,31.47,103,0.18
+Toàn vùng,Southeast Asia,2017,27.01,30.96,103,-0.21
+Toàn vùng,Southeast Asia,2018,27.05,31.09,102,-0.17
+Toàn vùng,Southeast Asia,2019,27.44,31.62,103,0.21
+Toàn vùng,Southeast Asia,2020,27.35,31.41,103,0.12
+Toàn vùng,Southeast Asia,2021,27.04,31.07,103,-0.19
+Toàn vùng,Southeast Asia,2022,26.91,30.9,100,-0.32
+Toàn vùng,Southeast Asia,2023,27.36,31.42,103,0.13
+Toàn vùng,Southeast Asia,2024,27.66,31.7,103,0.44
+Toàn vùng,Southeast Asia,2025,27.05,31.09,103,-0.18

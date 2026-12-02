@@ -1,0 +1,34 @@
+{
+  "target": "target",
+  "features": [
+    "t_lag0",
+    "t_lag1",
+    "t_lag2",
+    "t_lag7",
+    "tmax_lag0",
+    "tmin_lag0",
+    "t_roll3",
+    "t_roll7",
+    "t_roll30",
+    "dew_lag0",
+    "rh_lag0",
+    "wind_lag0",
+    "slp_lag0",
+    "slp_diff1",
+    "rain_lag1",
+    "doy_sin",
+    "doy_cos",
+    "month",
+    "clim_t",
+    "anom_lag0",
+    "lat",
+    "lon",
+    "elevation"
+  ],
+  "split": {
+    "train": "target_date <= 2022-12-31",
+    "validation": "2023",
+    "test": "2024-2025"
+  },
+  "stations": 103
+}

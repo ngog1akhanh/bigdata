@@ -1,0 +1,201 @@
+﻿STATION,station_name,country,month_start,year,month,temp_mean,temp_mean_anomaly,abs_anomaly,huong_di_thuong,muc_do,n_full_days,noi_dung_canh_bao
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2022-02-01,2022,2,14.89,-3.77,3.77,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,NOIBAI INTL (Việt Nam) tháng 2/2022: lệch -3.77°C
+VMU00vinh-1,VINH,Việt Nam,2019-02-01,2019,2,23.03,3.77,3.77,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,VINH (Việt Nam) tháng 2/2019: lệch +3.77°C
+VMM00048808,CAO BANG,Việt Nam,2022-02-01,2022,2,12.6,-3.71,3.71,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,CAO BANG (Việt Nam) tháng 2/2022: lệch -3.71°C
+VMM00048825,HA DONG,Việt Nam,2022-02-01,2022,2,15.25,-3.63,3.63,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,HA DONG (Việt Nam) tháng 2/2022: lệch -3.63°C
+VMU00vinh-1,VINH,Việt Nam,2024-04-01,2024,4,29.24,3.58,3.58,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,VINH (Việt Nam) tháng 4/2024: lệch +3.58°C
+VMM00048848,DONG HOI,Việt Nam,2019-02-01,2019,2,23.96,3.52,3.52,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,DONG HOI (Việt Nam) tháng 2/2019: lệch +3.52°C
+VMM00048838,MONG CAI,Việt Nam,2022-02-01,2022,2,13.55,-3.51,3.51,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,MONG CAI (Việt Nam) tháng 2/2022: lệch -3.51°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2024-04-01,2024,4,33.84,3.5,3.5,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,SAKON NAKHON (Thái Lan) tháng 4/2024: lệch +3.50°C
+VMM00048840,THANH HOA,Việt Nam,2019-02-01,2019,2,22.28,3.45,3.45,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,THANH HOA (Việt Nam) tháng 2/2019: lệch +3.45°C
+VMI0000VVPB,PHUBAI,Việt Nam,2024-04-01,2024,4,30.47,3.4,3.4,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,PHUBAI (Việt Nam) tháng 4/2024: lệch +3.40°C
+VMM00048826,PHU LIEN,Việt Nam,2022-02-01,2022,2,14.74,-3.4,3.4,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,PHU LIEN (Việt Nam) tháng 2/2022: lệch -3.40°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2024-04-01,2024,4,33.82,3.38,3.38,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,UBON RATCHATHANI (Thái Lan) tháng 4/2024: lệch +3.38°C
+VMI0000VVPB,PHUBAI,Việt Nam,2019-02-01,2019,2,25.02,3.38,3.38,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,PHUBAI (Việt Nam) tháng 2/2019: lệch +3.38°C
+VMM00048825,HA DONG,Việt Nam,2019-02-01,2019,2,22.23,3.36,3.36,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,HA DONG (Việt Nam) tháng 2/2019: lệch +3.36°C
+THI0000VTUV,ROI ET,Thái Lan,2024-04-01,2024,4,33.33,3.34,3.34,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,ROI ET (Thái Lan) tháng 4/2024: lệch +3.34°C
+VMM00048803,LAO CAI,Việt Nam,2019-02-01,2019,2,22.3,3.31,3.31,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,LAO CAI (Việt Nam) tháng 2/2019: lệch +3.31°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2019-02-01,2019,2,21.96,3.3,3.3,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,NOIBAI INTL (Việt Nam) tháng 2/2019: lệch +3.30°C
+VMM00048839,BACH LONG VI,Việt Nam,2022-02-01,2022,2,15.22,-3.28,3.28,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,BACH LONG VI (Việt Nam) tháng 2/2022: lệch -3.28°C
+VMM00048808,CAO BANG,Việt Nam,2020-04-01,2020,4,20.58,-3.25,3.25,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,CAO BANG (Việt Nam) tháng 4/2020: lệch -3.25°C
+VMM00048803,LAO CAI,Việt Nam,2022-02-01,2022,2,15.77,-3.21,3.21,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,LAO CAI (Việt Nam) tháng 2/2022: lệch -3.21°C
+VMM00048839,BACH LONG VI,Việt Nam,2019-02-01,2019,2,21.63,3.13,3.13,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),28,BACH LONG VI (Việt Nam) tháng 2/2019: lệch +3.13°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2016-02-01,2016,2,20.48,-3.11,3.11,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),29,LUANG PHABANG INTL (Lào) tháng 2/2016: lệch -3.11°C
+LAA00489555,PAKSE (BACK-UP),Lào,2024-04-01,2024,4,34.38,3.08,3.08,Nóng bất thường,Nghiêm trọng (|Δ| ≥ 3°C),27,PAKSE (BACK-UP) (Lào) tháng 4/2024: lệch +3.08°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2020-04-01,2020,4,21.89,-3.05,3.05,Lạnh bất thường,Nghiêm trọng (|Δ| ≥ 3°C),30,NOIBAI INTL (Việt Nam) tháng 4/2020: lệch -3.05°C
+VMM00048840,THANH HOA,Việt Nam,2022-02-01,2022,2,15.84,-2.99,2.99,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,THANH HOA (Việt Nam) tháng 2/2022: lệch -2.99°C
+LAI0000VLSK,SAVANNAKHET,Lào,2016-02-01,2016,2,22.43,-2.99,2.99,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,SAVANNAKHET (Lào) tháng 2/2016: lệch -2.99°C
+VMM00048803,LAO CAI,Việt Nam,2020-04-01,2020,4,22.72,-2.98,2.98,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAO CAI (Việt Nam) tháng 4/2020: lệch -2.98°C
+THM00048437,BURERAM,Thái Lan,2024-04-01,2024,4,33.01,2.97,2.97,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BURERAM (Thái Lan) tháng 4/2024: lệch +2.97°C
+LAI0000VLSK,SAVANNAKHET,Lào,2024-04-01,2024,4,33.46,2.96,2.96,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,SAVANNAKHET (Lào) tháng 4/2024: lệch +2.96°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2022-04-01,2022,4,27.48,-2.96,2.96,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,UBON RATCHATHANI (Thái Lan) tháng 4/2022: lệch -2.96°C
+VMM00048825,HA DONG,Việt Nam,2020-04-01,2020,4,22.23,-2.94,2.94,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,HA DONG (Việt Nam) tháng 4/2020: lệch -2.94°C
+VMU00vinh-1,VINH,Việt Nam,2022-02-01,2022,2,16.36,-2.89,2.89,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,VINH (Việt Nam) tháng 2/2022: lệch -2.89°C
+VMM00048826,PHU LIEN,Việt Nam,2019-02-01,2019,2,21.02,2.88,2.88,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,PHU LIEN (Việt Nam) tháng 2/2019: lệch +2.88°C
+LAI0000VLVT,WATTAY INTL,Lào,2025-01-01,2025,1,20.48,-2.87,2.87,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,WATTAY INTL (Lào) tháng 1/2025: lệch -2.87°C
+VMM00048803,LAO CAI,Việt Nam,2024-04-01,2024,4,28.57,2.87,2.87,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAO CAI (Việt Nam) tháng 4/2024: lệch +2.87°C
+VMM00048848,DONG HOI,Việt Nam,2024-04-01,2024,4,28.8,2.86,2.86,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,DONG HOI (Việt Nam) tháng 4/2024: lệch +2.86°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2016-01-01,2016,1,18.6,-2.85,2.85,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LUANG PHABANG INTL (Lào) tháng 1/2016: lệch -2.85°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2023-04-01,2023,4,31.75,2.84,2.84,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LUANG PHABANG INTL (Lào) tháng 4/2023: lệch +2.84°C
+VMU00vinh-1,VINH,Việt Nam,2016-02-01,2016,2,16.43,-2.82,2.82,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,VINH (Việt Nam) tháng 2/2016: lệch -2.82°C
+LAU048352-1,NONGKHAI,Lào,2024-04-01,2024,4,33.28,2.81,2.81,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NONGKHAI (Lào) tháng 4/2024: lệch +2.81°C
+CBI0000VDSR,SIEM REAP,Campuchia,2016-04-01,2016,4,32.82,2.8,2.8,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SIEM REAP (Campuchia) tháng 4/2016: lệch +2.80°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2024-04-01,2024,4,31.69,2.78,2.78,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),27,LUANG PHABANG INTL (Lào) tháng 4/2024: lệch +2.78°C
+CBU048462-1,ARANYAPRATHET,Campuchia,2024-04-01,2024,4,33.54,2.77,2.77,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,ARANYAPRATHET (Campuchia) tháng 4/2024: lệch +2.77°C
+LAA00489555,PAKSE (BACK-UP),Lào,2022-04-01,2022,4,28.53,-2.77,2.77,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),27,PAKSE (BACK-UP) (Lào) tháng 4/2022: lệch -2.77°C
+LAI0000VLSK,SAVANNAKHET,Lào,2021-01-01,2021,1,20.7,-2.77,2.77,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,SAVANNAKHET (Lào) tháng 1/2021: lệch -2.77°C
+VMI0000VVPB,PHUBAI,Việt Nam,2016-02-01,2016,2,18.87,-2.77,2.77,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,PHUBAI (Việt Nam) tháng 2/2016: lệch -2.77°C
+VMM00048848,DONG HOI,Việt Nam,2016-02-01,2016,2,17.68,-2.75,2.75,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,DONG HOI (Việt Nam) tháng 2/2016: lệch -2.75°C
+LAI0000VLSK,SAVANNAKHET,Lào,2019-02-01,2019,2,28.13,2.71,2.71,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,SAVANNAKHET (Lào) tháng 2/2019: lệch +2.71°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2019-02-01,2019,2,28.83,2.71,2.71,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,UBON RATCHATHANI (Thái Lan) tháng 2/2019: lệch +2.71°C
+LAI0000VLSK,SAVANNAKHET,Lào,2022-04-01,2022,4,27.8,-2.7,2.7,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SAVANNAKHET (Lào) tháng 4/2022: lệch -2.70°C
+VMM00048848,DONG HOI,Việt Nam,2019-04-01,2019,4,28.63,2.69,2.69,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,DONG HOI (Việt Nam) tháng 4/2019: lệch +2.69°C
+VMU00vinh-1,VINH,Việt Nam,2019-04-01,2019,4,28.32,2.66,2.66,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,VINH (Việt Nam) tháng 4/2019: lệch +2.66°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2025-01-01,2025,1,21.01,-2.65,2.65,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,SAKON NAKHON (Thái Lan) tháng 1/2025: lệch -2.65°C
+THI0000VTPB,PHETCHABUN,Thái Lan,2016-04-01,2016,4,33.26,2.65,2.65,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHETCHABUN (Thái Lan) tháng 4/2016: lệch +2.65°C
+VMM00048803,LAO CAI,Việt Nam,2016-02-01,2016,2,16.35,-2.64,2.64,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,LAO CAI (Việt Nam) tháng 2/2016: lệch -2.64°C
+VMM00048840,THANH HOA,Việt Nam,2024-04-01,2024,4,27.4,2.63,2.63,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,THANH HOA (Việt Nam) tháng 4/2024: lệch +2.63°C
+VMM00048825,HA DONG,Việt Nam,2024-04-01,2024,4,27.79,2.62,2.62,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,HA DONG (Việt Nam) tháng 4/2024: lệch +2.62°C
+VMM00048838,MONG CAI,Việt Nam,2020-04-01,2020,4,21.39,-2.62,2.62,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,MONG CAI (Việt Nam) tháng 4/2020: lệch -2.62°C
+THI0000VTPB,PHETCHABUN,Thái Lan,2021-04-01,2021,4,28.02,-2.59,2.59,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHETCHABUN (Thái Lan) tháng 4/2021: lệch -2.59°C
+VMM00048839,BACH LONG VI,Việt Nam,2019-04-01,2019,4,26.73,2.57,2.57,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BACH LONG VI (Việt Nam) tháng 4/2019: lệch +2.57°C
+THM00048437,BURERAM,Thái Lan,2019-02-01,2019,2,29.45,2.56,2.56,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,BURERAM (Thái Lan) tháng 2/2019: lệch +2.56°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2024-04-01,2024,4,32.67,2.54,2.54,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NAKHON RATCHASIMA (Thái Lan) tháng 4/2024: lệch +2.54°C
+VMM00048808,CAO BANG,Việt Nam,2019-02-01,2019,2,18.85,2.54,2.54,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,CAO BANG (Việt Nam) tháng 2/2019: lệch +2.54°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2025-01-01,2025,1,21.23,-2.52,2.52,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NAKHON RATCHASIMA (Thái Lan) tháng 1/2025: lệch -2.52°C
+VMM00048848,DONG HOI,Việt Nam,2021-01-01,2021,1,17.29,-2.51,2.51,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,DONG HOI (Việt Nam) tháng 1/2021: lệch -2.51°C
+VMM00048840,THANH HOA,Việt Nam,2016-02-01,2016,2,16.33,-2.51,2.51,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,THANH HOA (Việt Nam) tháng 2/2016: lệch -2.51°C
+VMM00048803,LAO CAI,Việt Nam,2021-01-01,2021,1,15.26,-2.5,2.5,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LAO CAI (Việt Nam) tháng 1/2021: lệch -2.50°C
+VMU00vinh-1,VINH,Việt Nam,2020-04-01,2020,4,23.17,-2.5,2.5,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,VINH (Việt Nam) tháng 4/2020: lệch -2.50°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2019-02-01,2019,2,27.98,2.5,2.5,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,SAKON NAKHON (Thái Lan) tháng 2/2019: lệch +2.50°C
+THI0000VTUV,ROI ET,Thái Lan,2022-05-01,2022,5,27.2,-2.49,2.49,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,ROI ET (Thái Lan) tháng 5/2022: lệch -2.49°C
+VMM00048848,DONG HOI,Việt Nam,2016-03-01,2016,3,20.49,-2.49,2.49,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,DONG HOI (Việt Nam) tháng 3/2016: lệch -2.49°C
+VMI0000VVPB,PHUBAI,Việt Nam,2019-04-01,2019,4,29.56,2.48,2.48,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHUBAI (Việt Nam) tháng 4/2019: lệch +2.48°C
+LAM00048953,SEKONG,Lào,2024-04-01,2024,4,32.2,2.47,2.47,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,SEKONG (Lào) tháng 4/2024: lệch +2.47°C
+VMM00048826,PHU LIEN,Việt Nam,2020-04-01,2020,4,21.49,-2.47,2.47,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHU LIEN (Việt Nam) tháng 4/2020: lệch -2.47°C
+THI0000VTUL,LOEI,Thái Lan,2025-01-01,2025,1,19.99,-2.46,2.46,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LOEI (Thái Lan) tháng 1/2025: lệch -2.46°C
+THI0000VTCP,PHRAE,Thái Lan,2024-04-01,2024,4,33.37,2.46,2.46,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHRAE (Thái Lan) tháng 4/2024: lệch +2.46°C
+VMM00048808,CAO BANG,Việt Nam,2022-05-01,2022,5,24.13,-2.46,2.46,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,CAO BANG (Việt Nam) tháng 5/2022: lệch -2.46°C
+LAU048352-1,NONGKHAI,Lào,2016-02-01,2016,2,22.94,-2.46,2.46,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,NONGKHAI (Lào) tháng 2/2016: lệch -2.46°C
+VMM00048838,MONG CAI,Việt Nam,2019-02-01,2019,2,19.51,2.45,2.45,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,MONG CAI (Việt Nam) tháng 2/2019: lệch +2.45°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2024-04-01,2024,4,27.37,2.44,2.44,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NOIBAI INTL (Việt Nam) tháng 4/2024: lệch +2.44°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2019-02-01,2019,2,29.24,2.44,2.44,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,NAKHON RATCHASIMA (Thái Lan) tháng 2/2019: lệch +2.44°C
+VMM00048808,CAO BANG,Việt Nam,2024-04-01,2024,4,26.26,2.43,2.43,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,CAO BANG (Việt Nam) tháng 4/2024: lệch +2.43°C
+VMM00048848,DONG HOI,Việt Nam,2022-02-01,2022,2,18.01,-2.43,2.43,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,DONG HOI (Việt Nam) tháng 2/2022: lệch -2.43°C
+VMI0000VVPB,PHUBAI,Việt Nam,2021-01-01,2021,1,18.48,-2.42,2.42,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PHUBAI (Việt Nam) tháng 1/2021: lệch -2.42°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2017-04-01,2017,4,27.93,-2.41,2.41,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SAKON NAKHON (Thái Lan) tháng 4/2017: lệch -2.41°C
+VMM00048838,MONG CAI,Việt Nam,2016-02-01,2016,2,14.66,-2.41,2.41,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,MONG CAI (Việt Nam) tháng 2/2016: lệch -2.41°C
+THI0000VTCL,LAMPANG,Thái Lan,2025-11-01,2025,11,23.08,-2.4,2.4,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAMPANG (Thái Lan) tháng 11/2025: lệch -2.40°C
+VMM00048840,THANH HOA,Việt Nam,2020-04-01,2020,4,22.37,-2.4,2.4,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,THANH HOA (Việt Nam) tháng 4/2020: lệch -2.40°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2019-03-01,2019,3,30.43,2.4,2.4,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,SAKON NAKHON (Thái Lan) tháng 3/2019: lệch +2.40°C
+VMM00048808,CAO BANG,Việt Nam,2016-02-01,2016,2,13.9,-2.4,2.4,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,CAO BANG (Việt Nam) tháng 2/2016: lệch -2.40°C
+VMM00048838,MONG CAI,Việt Nam,2024-04-01,2024,4,26.4,2.39,2.39,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,MONG CAI (Việt Nam) tháng 4/2024: lệch +2.39°C
+VMM00048803,LAO CAI,Việt Nam,2022-05-01,2022,5,26.05,-2.39,2.39,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LAO CAI (Việt Nam) tháng 5/2022: lệch -2.39°C
+VMI0000VVPB,PHUBAI,Việt Nam,2022-05-01,2022,5,26.85,-2.38,2.38,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PHUBAI (Việt Nam) tháng 5/2022: lệch -2.38°C
+THI0000VTCP,PHRAE,Thái Lan,2021-04-01,2021,4,28.53,-2.37,2.37,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHRAE (Thái Lan) tháng 4/2021: lệch -2.37°C
+THM00048437,BURERAM,Thái Lan,2020-01-01,2020,1,26.45,2.37,2.37,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BURERAM (Thái Lan) tháng 1/2020: lệch +2.37°C
+VMM00048826,PHU LIEN,Việt Nam,2016-02-01,2016,2,15.77,-2.37,2.37,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,PHU LIEN (Việt Nam) tháng 2/2016: lệch -2.37°C
+RPM00098851,GENERAL SANTOS,Philippines,2016-04-01,2016,4,30.67,2.36,2.36,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,GENERAL SANTOS (Philippines) tháng 4/2016: lệch +2.36°C
+LAI0000VLVT,WATTAY INTL,Lào,2024-04-01,2024,4,32.33,2.35,2.35,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,WATTAY INTL (Lào) tháng 4/2024: lệch +2.35°C
+VMM00048803,LAO CAI,Việt Nam,2020-01-01,2020,1,20.11,2.35,2.35,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,LAO CAI (Việt Nam) tháng 1/2020: lệch +2.35°C
+VMM00048825,HA DONG,Việt Nam,2025-11-01,2025,11,20.86,-2.34,2.34,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,HA DONG (Việt Nam) tháng 11/2025: lệch -2.34°C
+LAI0000VLSK,SAVANNAKHET,Lào,2025-01-01,2025,1,21.14,-2.33,2.33,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SAVANNAKHET (Lào) tháng 1/2025: lệch -2.33°C
+LAU048352-1,NONGKHAI,Lào,2025-01-01,2025,1,21.43,-2.33,2.33,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NONGKHAI (Lào) tháng 1/2025: lệch -2.33°C
+VMM00048826,PHU LIEN,Việt Nam,2024-04-01,2024,4,26.29,2.33,2.33,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHU LIEN (Việt Nam) tháng 4/2024: lệch +2.33°C
+LAM00048953,SEKONG,Lào,2025-01-01,2025,1,21.74,-2.31,2.31,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,SEKONG (Lào) tháng 1/2025: lệch -2.31°C
+THI0000VTCP,PHRAE,Thái Lan,2016-04-01,2016,4,33.21,2.31,2.31,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHRAE (Thái Lan) tháng 4/2016: lệch +2.31°C
+VMU00vinh-1,VINH,Việt Nam,2016-03-01,2016,3,19.93,-2.31,2.31,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,VINH (Việt Nam) tháng 3/2016: lệch -2.31°C
+THI0000VTUL,LOEI,Thái Lan,2024-04-01,2024,4,31.11,2.3,2.3,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LOEI (Thái Lan) tháng 4/2024: lệch +2.30°C
+VMM00048839,BACH LONG VI,Việt Nam,2016-02-01,2016,2,16.2,-2.3,2.3,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,BACH LONG VI (Việt Nam) tháng 2/2016: lệch -2.30°C
+VMU00vinh-1,VINH,Việt Nam,2020-01-01,2020,1,21.03,2.29,2.29,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,VINH (Việt Nam) tháng 1/2020: lệch +2.29°C
+THI0000VTUV,ROI ET,Thái Lan,2021-01-01,2021,1,21.72,-2.26,2.26,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,ROI ET (Thái Lan) tháng 1/2021: lệch -2.26°C
+VMM00048839,BACH LONG VI,Việt Nam,2020-02-01,2020,2,20.77,2.26,2.26,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,BACH LONG VI (Việt Nam) tháng 2/2020: lệch +2.26°C
+LAI0000VLSK,SAVANNAKHET,Lào,2016-04-01,2016,4,32.76,2.26,2.26,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SAVANNAKHET (Lào) tháng 4/2016: lệch +2.26°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2017-02-01,2017,2,23.23,-2.25,2.25,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,SAKON NAKHON (Thái Lan) tháng 2/2017: lệch -2.25°C
+LAI0000VLSK,SAVANNAKHET,Lào,2022-05-01,2022,5,27.35,-2.24,2.24,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SAVANNAKHET (Lào) tháng 5/2022: lệch -2.24°C
+LAM00048953,SEKONG,Lào,2022-04-01,2022,4,27.49,-2.24,2.24,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SEKONG (Lào) tháng 4/2022: lệch -2.24°C
+THM00048437,BURERAM,Thái Lan,2020-05-01,2020,5,31.58,2.24,2.24,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BURERAM (Thái Lan) tháng 5/2020: lệch +2.24°C
+LAU048352-1,NONGKHAI,Lào,2019-02-01,2019,2,27.64,2.24,2.24,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,NONGKHAI (Lào) tháng 2/2019: lệch +2.24°C
+VMW00041003,DA NANG,Việt Nam,2019-02-01,2019,2,25.22,2.24,2.24,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,DA NANG (Việt Nam) tháng 2/2019: lệch +2.24°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2016-04-01,2016,4,32.68,2.23,2.23,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,UBON RATCHATHANI (Thái Lan) tháng 4/2016: lệch +2.23°C
+VMI0000VVPB,PHUBAI,Việt Nam,2020-04-01,2020,4,24.86,-2.22,2.22,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHUBAI (Việt Nam) tháng 4/2020: lệch -2.22°C
+THI0000VTUL,LOEI,Thái Lan,2020-01-01,2020,1,24.67,2.22,2.22,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LOEI (Thái Lan) tháng 1/2020: lệch +2.22°C
+THM00048437,BURERAM,Thái Lan,2025-01-01,2025,1,21.87,-2.21,2.21,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BURERAM (Thái Lan) tháng 1/2025: lệch -2.21°C
+VMM00048848,DONG HOI,Việt Nam,2020-01-01,2020,1,22.01,2.21,2.21,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,DONG HOI (Việt Nam) tháng 1/2020: lệch +2.21°C
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2018-04-01,2018,4,24.94,-2.2,2.2,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,CHIANG RAI INTL (Thái Lan) tháng 4/2018: lệch -2.20°C
+LAA00489555,PAKSE (BACK-UP),Lào,2016-02-01,2016,2,25.64,-2.2,2.2,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,PAKSE (BACK-UP) (Lào) tháng 2/2016: lệch -2.20°C
+VMI0000VVPB,PHUBAI,Việt Nam,2022-02-01,2022,2,19.45,-2.19,2.19,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,PHUBAI (Việt Nam) tháng 2/2022: lệch -2.19°C
+VMM00048808,CAO BANG,Việt Nam,2021-02-01,2021,2,18.49,2.19,2.19,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),26,CAO BANG (Việt Nam) tháng 2/2021: lệch +2.19°C
+VMM00048848,DONG HOI,Việt Nam,2025-03-01,2025,3,20.8,-2.18,2.18,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,DONG HOI (Việt Nam) tháng 3/2025: lệch -2.18°C
+THI0000VTCP,PHRAE,Thái Lan,2025-01-01,2025,1,20.95,-2.18,2.18,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PHRAE (Thái Lan) tháng 1/2025: lệch -2.18°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2019-05-01,2019,5,31.45,2.18,2.18,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,LUANG PHABANG INTL (Lào) tháng 5/2019: lệch +2.18°C
+VMM00048825,HA DONG,Việt Nam,2022-11-01,2022,11,25.37,2.17,2.17,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,HA DONG (Việt Nam) tháng 11/2022: lệch +2.17°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2021-01-01,2021,1,22.27,-2.17,2.17,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,UBON RATCHATHANI (Thái Lan) tháng 1/2021: lệch -2.17°C
+VMM00048839,BACH LONG VI,Việt Nam,2021-01-01,2021,1,16.25,-2.17,2.17,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BACH LONG VI (Việt Nam) tháng 1/2021: lệch -2.17°C
+VMM00048839,BACH LONG VI,Việt Nam,2020-01-01,2020,1,20.58,2.17,2.17,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BACH LONG VI (Việt Nam) tháng 1/2020: lệch +2.17°C
+THM00048437,BURERAM,Thái Lan,2025-11-01,2025,11,23.64,-2.16,2.16,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BURERAM (Thái Lan) tháng 11/2025: lệch -2.16°C
+LAU048352-1,NONGKHAI,Lào,2024-02-01,2024,2,27.57,2.16,2.16,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,NONGKHAI (Lào) tháng 2/2024: lệch +2.16°C
+THM00048437,BURERAM,Thái Lan,2022-04-01,2022,4,27.89,-2.16,2.16,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BURERAM (Thái Lan) tháng 4/2022: lệch -2.16°C
+LAI0000VLSK,SAVANNAKHET,Lào,2020-01-01,2020,1,25.63,2.16,2.16,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),23,SAVANNAKHET (Lào) tháng 1/2020: lệch +2.16°C
+THI0000VTCL,LAMPANG,Thái Lan,2018-04-01,2018,4,28.7,-2.16,2.16,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAMPANG (Thái Lan) tháng 4/2018: lệch -2.16°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016-02-01,2016,2,16.5,-2.16,2.16,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,NOIBAI INTL (Việt Nam) tháng 2/2016: lệch -2.16°C
+VMM00048826,PHU LIEN,Việt Nam,2021-10-01,2021,10,23.07,-2.15,2.15,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),27,PHU LIEN (Việt Nam) tháng 10/2021: lệch -2.15°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2023-01-01,2023,1,21.6,-2.14,2.14,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NAKHON RATCHASIMA (Thái Lan) tháng 1/2023: lệch -2.14°C
+THI0000VTUV,ROI ET,Thái Lan,2022-04-01,2022,4,27.85,-2.14,2.14,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,ROI ET (Thái Lan) tháng 4/2022: lệch -2.14°C
+VMI0000VVPB,PHUBAI,Việt Nam,2022-04-01,2022,4,24.93,-2.14,2.14,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHUBAI (Việt Nam) tháng 4/2022: lệch -2.14°C
+VMM00048803,LAO CAI,Việt Nam,2021-11-01,2021,11,20.4,-2.14,2.14,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAO CAI (Việt Nam) tháng 11/2021: lệch -2.14°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2018-02-01,2018,2,24.66,-2.14,2.14,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,NAKHON RATCHASIMA (Thái Lan) tháng 2/2018: lệch -2.14°C
+THI0000VTUV,ROI ET,Thái Lan,2025-01-01,2025,1,21.85,-2.13,2.13,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,ROI ET (Thái Lan) tháng 1/2025: lệch -2.13°C
+THI0000VTBD,BANGKOK INTL,Thái Lan,2024-04-01,2024,4,33.07,2.13,2.13,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BANGKOK INTL (Thái Lan) tháng 4/2024: lệch +2.13°C
+VMM00048839,BACH LONG VI,Việt Nam,2024-04-01,2024,4,26.28,2.12,2.12,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BACH LONG VI (Việt Nam) tháng 4/2024: lệch +2.12°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2022-11-01,2022,11,25.17,2.12,2.12,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NOIBAI INTL (Việt Nam) tháng 11/2022: lệch +2.12°C
+THI0000VTUV,ROI ET,Thái Lan,2019-02-01,2019,2,28.05,2.12,2.12,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,ROI ET (Thái Lan) tháng 2/2019: lệch +2.12°C
+VMM00048848,DONG HOI,Việt Nam,2018-02-01,2018,2,18.32,-2.12,2.12,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,DONG HOI (Việt Nam) tháng 2/2018: lệch -2.12°C
+VMM00048826,PHU LIEN,Việt Nam,2016-03-01,2016,3,18.82,-2.12,2.12,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHU LIEN (Việt Nam) tháng 3/2016: lệch -2.12°C
+VMM00048840,THANH HOA,Việt Nam,2019-04-01,2019,4,26.87,2.11,2.11,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,THANH HOA (Việt Nam) tháng 4/2019: lệch +2.11°C
+VMM00048840,THANH HOA,Việt Nam,2016-03-01,2016,3,19.54,-2.11,2.11,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,THANH HOA (Việt Nam) tháng 3/2016: lệch -2.11°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2024-02-01,2024,2,28.22,2.1,2.1,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,UBON RATCHATHANI (Thái Lan) tháng 2/2024: lệch +2.10°C
+VMI0000VVPB,PHUBAI,Việt Nam,2020-01-01,2020,1,22.99,2.1,2.1,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PHUBAI (Việt Nam) tháng 1/2020: lệch +2.10°C
+THI0000VTUL,LOEI,Thái Lan,2016-04-01,2016,4,30.91,2.1,2.1,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LOEI (Thái Lan) tháng 4/2016: lệch +2.10°C
+VMM00048825,HA DONG,Việt Nam,2016-02-01,2016,2,16.77,-2.1,2.1,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,HA DONG (Việt Nam) tháng 2/2016: lệch -2.10°C
+LAA00489555,PAKSE (BACK-UP),Lào,2021-01-01,2021,1,24.05,-2.09,2.09,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PAKSE (BACK-UP) (Lào) tháng 1/2021: lệch -2.09°C
+VMM00048848,DONG HOI,Việt Nam,2020-04-01,2020,4,23.85,-2.09,2.09,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,DONG HOI (Việt Nam) tháng 4/2020: lệch -2.09°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2018-12-01,2018,12,25.64,2.09,2.09,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NAKHON RATCHASIMA (Thái Lan) tháng 12/2018: lệch +2.09°C
+THM00048437,BURERAM,Thái Lan,2018-12-01,2018,12,26.3,2.09,2.09,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BURERAM (Thái Lan) tháng 12/2018: lệch +2.09°C
+VMM00048803,LAO CAI,Việt Nam,2025-12-01,2025,12,20.52,2.08,2.08,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LAO CAI (Việt Nam) tháng 12/2025: lệch +2.08°C
+CBU048462-1,ARANYAPRATHET,Campuchia,2025-01-01,2025,1,24.9,-2.08,2.08,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,ARANYAPRATHET (Campuchia) tháng 1/2025: lệch -2.08°C
+LAM00048953,SEKONG,Lào,2021-01-01,2021,1,21.98,-2.08,2.08,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,SEKONG (Lào) tháng 1/2021: lệch -2.08°C
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2022-04-01,2022,4,26.85,-2.07,2.07,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LUANG PHABANG INTL (Lào) tháng 4/2022: lệch -2.07°C
+VMM00048825,HA DONG,Việt Nam,2021-10-01,2021,10,23.86,-2.07,2.07,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),28,HA DONG (Việt Nam) tháng 10/2021: lệch -2.07°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2016-02-01,2016,2,24.05,-2.07,2.07,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,UBON RATCHATHANI (Thái Lan) tháng 2/2016: lệch -2.07°C
+THI0000VTPB,PHETCHABUN,Thái Lan,2024-04-01,2024,4,32.66,2.06,2.06,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHETCHABUN (Thái Lan) tháng 4/2024: lệch +2.06°C
+VMM00048808,CAO BANG,Việt Nam,2022-11-01,2022,11,21.98,2.06,2.06,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,CAO BANG (Việt Nam) tháng 11/2022: lệch +2.06°C
+VMM00048825,HA DONG,Việt Nam,2016-03-01,2016,3,19.96,-2.06,2.06,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,HA DONG (Việt Nam) tháng 3/2016: lệch -2.06°C
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2016-01-01,2016,1,18.14,-2.06,2.06,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,CHIANG RAI INTL (Thái Lan) tháng 1/2016: lệch -2.06°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2025-11-01,2025,11,21.0,-2.05,2.05,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NOIBAI INTL (Việt Nam) tháng 11/2025: lệch -2.05°C
+LAU048352-1,NONGKHAI,Lào,2025-11-01,2025,11,24.48,-2.04,2.04,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NONGKHAI (Lào) tháng 11/2025: lệch -2.04°C
+LAA00489555,PAKSE (BACK-UP),Lào,2022-05-01,2022,5,27.87,-2.04,2.04,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,PAKSE (BACK-UP) (Lào) tháng 5/2022: lệch -2.04°C
+THI0000VTCL,LAMPANG,Thái Lan,2021-04-01,2021,4,28.81,-2.04,2.04,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,LAMPANG (Thái Lan) tháng 4/2021: lệch -2.04°C
+LAU048352-1,NONGKHAI,Lào,2021-01-01,2021,1,21.72,-2.04,2.04,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NONGKHAI (Lào) tháng 1/2021: lệch -2.04°C
+VMM00048839,BACH LONG VI,Việt Nam,2016-03-01,2016,3,18.84,-2.04,2.04,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,BACH LONG VI (Việt Nam) tháng 3/2016: lệch -2.04°C
+VMM00048808,CAO BANG,Việt Nam,2025-12-01,2025,12,17.7,2.03,2.03,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,CAO BANG (Việt Nam) tháng 12/2025: lệch +2.03°C
+THI0000VTSG,KRABI,Thái Lan,2024-04-01,2024,4,30.54,2.03,2.03,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,KRABI (Thái Lan) tháng 4/2024: lệch +2.03°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2023-01-01,2023,1,21.63,-2.03,2.03,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,SAKON NAKHON (Thái Lan) tháng 1/2023: lệch -2.03°C
+VMM00048838,MONG CAI,Việt Nam,2022-11-01,2022,11,24.17,2.03,2.03,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,MONG CAI (Việt Nam) tháng 11/2022: lệch +2.03°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2025-01-01,2025,1,22.41,-2.02,2.02,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,UBON RATCHATHANI (Thái Lan) tháng 1/2025: lệch -2.02°C
+VMM00048839,BACH LONG VI,Việt Nam,2022-05-01,2022,5,25.55,-2.02,2.02,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BACH LONG VI (Việt Nam) tháng 5/2022: lệch -2.02°C
+THI0000VTUL,LOEI,Thái Lan,2021-01-01,2021,1,20.44,-2.02,2.02,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LOEI (Thái Lan) tháng 1/2021: lệch -2.02°C
+THI0000VTCP,PHRAE,Thái Lan,2019-04-01,2019,4,32.93,2.02,2.02,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHRAE (Thái Lan) tháng 4/2019: lệch +2.02°C
+THI0000VTCP,PHRAE,Thái Lan,2018-04-01,2018,4,28.89,-2.02,2.02,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,PHRAE (Thái Lan) tháng 4/2018: lệch -2.02°C
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2018-04-01,2018,4,28.42,-2.02,2.02,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,UBON RATCHATHANI (Thái Lan) tháng 4/2018: lệch -2.02°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016-12-01,2016,12,20.9,2.02,2.02,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NOIBAI INTL (Việt Nam) tháng 12/2016: lệch +2.02°C
+VMM00048803,LAO CAI,Việt Nam,2022-11-01,2022,11,24.55,2.01,2.01,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,LAO CAI (Việt Nam) tháng 11/2022: lệch +2.01°C
+VMU00vinh-1,VINH,Việt Nam,2021-01-01,2021,1,16.73,-2.01,2.01,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,VINH (Việt Nam) tháng 1/2021: lệch -2.01°C
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2019-05-01,2019,5,29.76,2.01,2.01,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,CHIANG RAI INTL (Thái Lan) tháng 5/2019: lệch +2.01°C
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016-10-01,2016,10,27.87,2.01,2.01,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,NOIBAI INTL (Việt Nam) tháng 10/2016: lệch +2.01°C
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2025-11-01,2025,11,23.18,-2.0,2.0,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NAKHON RATCHASIMA (Thái Lan) tháng 11/2025: lệch -2.00°C
+VMU00vinh-1,VINH,Việt Nam,2025-03-01,2025,3,20.23,-2.0,2.0,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,VINH (Việt Nam) tháng 3/2025: lệch -2.00°C
+THI0000VTCL,LAMPANG,Thái Lan,2025-01-01,2025,1,21.04,-2.0,2.0,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,LAMPANG (Thái Lan) tháng 1/2025: lệch -2.00°C
+THI0000VTUI,SAKON NAKHON,Thái Lan,2024-02-01,2024,2,27.48,2.0,2.0,Nóng bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),29,SAKON NAKHON (Thái Lan) tháng 2/2024: lệch +2.00°C
+THM00048437,BURERAM,Thái Lan,2022-05-01,2022,5,27.35,-2.0,2.0,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),31,BURERAM (Thái Lan) tháng 5/2022: lệch -2.00°C
+LAU048352-1,NONGKHAI,Lào,2022-04-01,2022,4,28.47,-2.0,2.0,Lạnh bất thường,Cảnh báo (2°C ≤ |Δ| < 3°C),30,NONGKHAI (Lào) tháng 4/2022: lệch -2.00°C

@@ -1,0 +1,6 @@
+﻿bien,khoang_hop_ly,so_gia_tri_ngoai_khoang,ty_le_%,min,max,tram_nhieu_nhat
+temperature,0 – 50,666,0.0062,-36.3,60.1,"CBI0000VDSR (645), CBM00048985 (8), BMM00048055 (6)"
+dew_point_temperature,-10 – 35,36,0.0003,-77.0,50.0,"VMM00048838 (12), CBM00048985 (6), CBI0000VDSR (6)"
+relative_humidity,1 – 100,1,0.0,0.0,100.0,LAM00048941 (1)
+wind_speed,0 – 50,38,0.0004,0.0,90.0,"CBM00048985 (10), RPM00098434 (5), RPI0000RPUI (3)"
+sea_level_pressure,950 – 1050,143,0.0041,901.9,1087.9,"CBM00048998 (103), LAI0000VLSB (8), LAM00048935 (7)"
