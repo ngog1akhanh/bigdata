@@ -1,0 +1,20 @@
+﻿column,ten_tieng_viet,don_vi,ghi_chu
+temperature,Nhiệt độ không khí (~2 m),°C,"chính xác tới 0,1"
+dew_point_temperature,Nhiệt độ điểm sương,°C,"chính xác tới 0,1"
+relative_humidity,Độ ẩm tương đối,%,đo trực tiếp hoặc tính từ nhiệt độ + điểm sương (mã D = derived)
+wet_bulb_temperature,Nhiệt độ bầu ướt,°C,đo hoặc tính toán
+station_level_pressure,Khí áp tại trạm,hPa,
+sea_level_pressure,Khí áp quy về mực nước biển,hPa,
+altimeter,Khí áp altimeter (hàng không),hPa,quy về mực biển theo khí quyển chuẩn
+wind_direction,Hướng gió,độ,"360 = Bắc, 180 = Nam; tài liệu: '000' = lặng gió (dữ liệu thực tế: xem 1.10d)"
+wind_speed,Tốc độ gió,m/s,
+wind_gust,Gió giật,m/s,đỉnh gió ngắn (<20 giây)
+visibility,Tầm nhìn xa ngang,km,
+precipitation,Lượng mưa (≈ trong 1 giờ),mm,tổng mưa của giờ; có thể là tổng chạy trong giờ (lấy bản tin cuối giờ)
+precipitation_3_hour,Lượng mưa tích lũy 3 giờ,mm,từ bản tin SYNOP (FM12)
+precipitation_6_hour,Lượng mưa tích lũy 6 giờ,mm,từ bản tin SYNOP (FM12)
+precipitation_12_hour,Lượng mưa tích lũy 12 giờ,mm,từ bản tin SYNOP (FM12)
+precipitation_24_hour,Lượng mưa tích lũy 24 giờ,mm,từ bản tin SYNOP (FM12)
+pressure_3hr_change,Biến thiên khí áp 3 giờ,hPa,kèm mã xu hướng 0–8
+snow_depth,Độ dày tuyết,mm,hầu như không có ở ĐNÁ
+REM,Bản tin gốc (METAR/SYNOP),text,"chuỗi mã hóa gốc, không dùng để tính toán"

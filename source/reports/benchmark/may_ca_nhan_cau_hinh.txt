@@ -1,0 +1,6 @@
+Hệ điều hành: Windows-10-10.0.26300-SP0
+CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | 12 nhân vật lý, 16 luồng
+RAM: 15.7 GB
+Python 3.11.9, pandas 2.3.3
+PySpark 3.5.3
+Java: openjdk version "17.0.21.1" 2026-11-17

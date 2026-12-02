@@ -1,0 +1,20 @@
+﻿column,mo_ta,dtype,%_co_gia_tri
+STATION,Mã trạm GHCNh,category,100.0
+country,Quốc gia,category,100.0
+date,Ngày theo giờ địa phương,datetime64[ns],100.0
+year,Năm,int16,100.0
+month,Tháng,int8,100.0
+full_day,True nếu nhiệt độ có ở ≥ 6/8 khung 3 giờ,bool,100.0
+has_afternoon,True nếu có đo nhiệt độ lúc 12–16 giờ,bool,100.0
+n_slots_temp,Số khung 3 giờ có nhiệt độ (0–8),int16,100.0
+n_obs_temp,Số lần đo nhiệt độ hợp lệ trong ngày,int16,100.0
+temp_mean,"Nhiệt độ trung bình ngày (°C), chỉ khi full_day",float32,78.2
+temp_max,Nhiệt độ cao nhất ngày (°C),float32,98.5
+temp_min,"Nhiệt độ thấp nhất ngày (°C), chỉ khi full_day",float32,78.2
+dew_point_temperature_mean,Điểm sương TB ngày (°C),float32,78.2
+relative_humidity_mean,Độ ẩm TB ngày (%),float32,78.2
+wind_speed_mean,Tốc độ gió TB ngày (m/s),float32,77.8
+wind_speed_max,"Tốc độ gió lớn nhất ngày (m/s), chỉ khi full_day",float32,78.2
+visibility_mean,"Tầm nhìn TB ngày (km, METAR giới hạn 10 km)",float32,77.2
+sea_level_pressure_mean,Khí áp mực biển TB ngày (hPa),float32,61.0
+rain_24h,Lượng mưa 24 giờ gán cho ngày (mm); NaN = không có bản tin,float32,45.2

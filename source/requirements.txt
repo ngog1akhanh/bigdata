@@ -1,0 +1,17 @@
+# Môi trường chạy pipeline GHCNh Đông Nam Á (đã kiểm tra với Python 3.10)
+pandas==2.3.3
+numpy==2.2.6
+pyarrow>=21
+scikit-learn==1.7.2      # giữ đúng phiên bản để nạp được models/*.joblib
+matplotlib
+seaborn
+plotly
+joblib
+kagglehub
+psutil
+jupyter
+# Bước 8 (so sánh Spark) – cần Java 17 trở lên
+pyspark==3.5.3
+# API dự báo và cảnh báo (api/app.py)
+fastapi
+uvicorn

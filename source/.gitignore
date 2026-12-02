@@ -1,0 +1,22 @@
+# Môi trường Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dữ liệu gốc (tải từ Kaggle: lmt1616/bigdata-projectt6)
+archive/
+archive.zip
+data/raw/
+
+# Dữ liệu trung gian, tạo lại bằng notebook 01 và 03
+data/interim/
+
+# Dữ liệu tạm khi đo Spark
+data/bench_tmp/
+reports/benchmark/spark_daily_*/
+
+# Tệp riêng trên máy
+results/
+source/
+thời gian chạy notebook.txt
+*.log

@@ -1,0 +1,201 @@
+﻿STATION,station_name,country,year,month,temp_mean,temp_mean_anomaly,loai
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2016,1,18.6,-2.85,lạnh bất thường
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2016,1,18.14,-2.06,lạnh bất thường
+LAA00489555,PAKSE (BACK-UP),Lào,2016,2,25.64,-2.2,lạnh bất thường
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2016,2,20.48,-3.11,lạnh bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2016,2,22.43,-2.99,lạnh bất thường
+LAU048352-1,NONGKHAI,Lào,2016,2,22.94,-2.46,lạnh bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2016,2,24.05,-2.07,lạnh bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016,2,16.5,-2.16,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2016,2,18.87,-2.77,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2016,2,16.35,-2.64,lạnh bất thường
+VMM00048808,CAO BANG,Việt Nam,2016,2,13.9,-2.4,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2016,2,16.77,-2.1,lạnh bất thường
+VMM00048826,PHU LIEN,Việt Nam,2016,2,15.77,-2.37,lạnh bất thường
+VMM00048838,MONG CAI,Việt Nam,2016,2,14.66,-2.41,lạnh bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2016,2,16.2,-2.3,lạnh bất thường
+VMM00048840,THANH HOA,Việt Nam,2016,2,16.33,-2.51,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2016,2,17.68,-2.75,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2016,2,16.43,-2.82,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2016,3,19.96,-2.06,lạnh bất thường
+VMM00048826,PHU LIEN,Việt Nam,2016,3,18.82,-2.12,lạnh bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2016,3,18.84,-2.04,lạnh bất thường
+VMM00048840,THANH HOA,Việt Nam,2016,3,19.54,-2.11,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2016,3,20.49,-2.49,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2016,3,19.93,-2.31,lạnh bất thường
+CBI0000VDSR,SIEM REAP,Campuchia,2016,4,32.82,2.8,nóng bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2016,4,32.76,2.26,nóng bất thường
+RPM00098851,GENERAL SANTOS,Philippines,2016,4,30.67,2.36,nóng bất thường
+THI0000VTCP,PHRAE,Thái Lan,2016,4,33.21,2.31,nóng bất thường
+THI0000VTPB,PHETCHABUN,Thái Lan,2016,4,33.26,2.65,nóng bất thường
+THI0000VTUL,LOEI,Thái Lan,2016,4,30.91,2.1,nóng bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2016,4,32.68,2.23,nóng bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016,10,27.87,2.01,nóng bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2016,12,20.9,2.02,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2017,2,23.23,-2.25,lạnh bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2017,4,27.93,-2.41,lạnh bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2018,2,24.66,-2.14,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2018,2,18.32,-2.12,lạnh bất thường
+THI0000VTCL,LAMPANG,Thái Lan,2018,4,28.7,-2.16,lạnh bất thường
+THI0000VTCP,PHRAE,Thái Lan,2018,4,28.89,-2.02,lạnh bất thường
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2018,4,24.94,-2.2,lạnh bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2018,4,28.42,-2.02,lạnh bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2018,12,25.64,2.09,nóng bất thường
+THM00048437,BURERAM,Thái Lan,2018,12,26.3,2.09,nóng bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2019,2,28.13,2.71,nóng bất thường
+LAU048352-1,NONGKHAI,Lào,2019,2,27.64,2.24,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2019,2,27.98,2.5,nóng bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2019,2,29.24,2.44,nóng bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2019,2,28.83,2.71,nóng bất thường
+THI0000VTUV,ROI ET,Thái Lan,2019,2,28.05,2.12,nóng bất thường
+THM00048437,BURERAM,Thái Lan,2019,2,29.45,2.56,nóng bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2019,2,21.96,3.3,nóng bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2019,2,25.02,3.38,nóng bất thường
+VMM00048803,LAO CAI,Việt Nam,2019,2,22.3,3.31,nóng bất thường
+VMM00048808,CAO BANG,Việt Nam,2019,2,18.85,2.54,nóng bất thường
+VMM00048825,HA DONG,Việt Nam,2019,2,22.23,3.36,nóng bất thường
+VMM00048826,PHU LIEN,Việt Nam,2019,2,21.02,2.88,nóng bất thường
+VMM00048838,MONG CAI,Việt Nam,2019,2,19.51,2.45,nóng bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2019,2,21.63,3.13,nóng bất thường
+VMM00048840,THANH HOA,Việt Nam,2019,2,22.28,3.45,nóng bất thường
+VMM00048848,DONG HOI,Việt Nam,2019,2,23.96,3.52,nóng bất thường
+VMU00vinh-1,VINH,Việt Nam,2019,2,23.03,3.77,nóng bất thường
+VMW00041003,DA NANG,Việt Nam,2019,2,25.22,2.24,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2019,3,30.43,2.4,nóng bất thường
+THI0000VTCP,PHRAE,Thái Lan,2019,4,32.93,2.02,nóng bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2019,4,29.56,2.48,nóng bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2019,4,26.73,2.57,nóng bất thường
+VMM00048840,THANH HOA,Việt Nam,2019,4,26.87,2.11,nóng bất thường
+VMM00048848,DONG HOI,Việt Nam,2019,4,28.63,2.69,nóng bất thường
+VMU00vinh-1,VINH,Việt Nam,2019,4,28.32,2.66,nóng bất thường
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2019,5,31.45,2.18,nóng bất thường
+THI0000VTCT,CHIANG RAI INTL,Thái Lan,2019,5,29.76,2.01,nóng bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2020,1,25.63,2.16,nóng bất thường
+THI0000VTUL,LOEI,Thái Lan,2020,1,24.67,2.22,nóng bất thường
+THM00048437,BURERAM,Thái Lan,2020,1,26.45,2.37,nóng bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2020,1,22.99,2.1,nóng bất thường
+VMM00048803,LAO CAI,Việt Nam,2020,1,20.11,2.35,nóng bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2020,1,20.58,2.17,nóng bất thường
+VMM00048848,DONG HOI,Việt Nam,2020,1,22.01,2.21,nóng bất thường
+VMU00vinh-1,VINH,Việt Nam,2020,1,21.03,2.29,nóng bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2020,2,20.77,2.26,nóng bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2020,4,21.89,-3.05,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2020,4,24.86,-2.22,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2020,4,22.72,-2.98,lạnh bất thường
+VMM00048808,CAO BANG,Việt Nam,2020,4,20.58,-3.25,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2020,4,22.23,-2.94,lạnh bất thường
+VMM00048826,PHU LIEN,Việt Nam,2020,4,21.49,-2.47,lạnh bất thường
+VMM00048838,MONG CAI,Việt Nam,2020,4,21.39,-2.62,lạnh bất thường
+VMM00048840,THANH HOA,Việt Nam,2020,4,22.37,-2.4,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2020,4,23.85,-2.09,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2020,4,23.17,-2.5,lạnh bất thường
+THM00048437,BURERAM,Thái Lan,2020,5,31.58,2.24,nóng bất thường
+LAA00489555,PAKSE (BACK-UP),Lào,2021,1,24.05,-2.09,lạnh bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2021,1,20.7,-2.77,lạnh bất thường
+LAM00048953,SEKONG,Lào,2021,1,21.98,-2.08,lạnh bất thường
+LAU048352-1,NONGKHAI,Lào,2021,1,21.72,-2.04,lạnh bất thường
+THI0000VTUL,LOEI,Thái Lan,2021,1,20.44,-2.02,lạnh bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2021,1,22.27,-2.17,lạnh bất thường
+THI0000VTUV,ROI ET,Thái Lan,2021,1,21.72,-2.26,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2021,1,18.48,-2.42,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2021,1,15.26,-2.5,lạnh bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2021,1,16.25,-2.17,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2021,1,17.29,-2.51,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2021,1,16.73,-2.01,lạnh bất thường
+VMM00048808,CAO BANG,Việt Nam,2021,2,18.49,2.19,nóng bất thường
+THI0000VTCL,LAMPANG,Thái Lan,2021,4,28.81,-2.04,lạnh bất thường
+THI0000VTCP,PHRAE,Thái Lan,2021,4,28.53,-2.37,lạnh bất thường
+THI0000VTPB,PHETCHABUN,Thái Lan,2021,4,28.02,-2.59,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2021,10,23.86,-2.07,lạnh bất thường
+VMM00048826,PHU LIEN,Việt Nam,2021,10,23.07,-2.15,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2021,11,20.4,-2.14,lạnh bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2022,2,14.89,-3.77,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2022,2,19.45,-2.19,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2022,2,15.77,-3.21,lạnh bất thường
+VMM00048808,CAO BANG,Việt Nam,2022,2,12.6,-3.71,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2022,2,15.25,-3.63,lạnh bất thường
+VMM00048826,PHU LIEN,Việt Nam,2022,2,14.74,-3.4,lạnh bất thường
+VMM00048838,MONG CAI,Việt Nam,2022,2,13.55,-3.51,lạnh bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2022,2,15.22,-3.28,lạnh bất thường
+VMM00048840,THANH HOA,Việt Nam,2022,2,15.84,-2.99,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2022,2,18.01,-2.43,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2022,2,16.36,-2.89,lạnh bất thường
+LAA00489555,PAKSE (BACK-UP),Lào,2022,4,28.53,-2.77,lạnh bất thường
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2022,4,26.85,-2.07,lạnh bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2022,4,27.8,-2.7,lạnh bất thường
+LAM00048953,SEKONG,Lào,2022,4,27.49,-2.24,lạnh bất thường
+LAU048352-1,NONGKHAI,Lào,2022,4,28.47,-2.0,lạnh bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2022,4,27.48,-2.96,lạnh bất thường
+THI0000VTUV,ROI ET,Thái Lan,2022,4,27.85,-2.14,lạnh bất thường
+THM00048437,BURERAM,Thái Lan,2022,4,27.89,-2.16,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2022,4,24.93,-2.14,lạnh bất thường
+LAA00489555,PAKSE (BACK-UP),Lào,2022,5,27.87,-2.04,lạnh bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2022,5,27.35,-2.24,lạnh bất thường
+THI0000VTUV,ROI ET,Thái Lan,2022,5,27.2,-2.49,lạnh bất thường
+THM00048437,BURERAM,Thái Lan,2022,5,27.35,-2.0,lạnh bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2022,5,26.85,-2.38,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2022,5,26.05,-2.39,lạnh bất thường
+VMM00048808,CAO BANG,Việt Nam,2022,5,24.13,-2.46,lạnh bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2022,5,25.55,-2.02,lạnh bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2022,11,25.17,2.12,nóng bất thường
+VMM00048803,LAO CAI,Việt Nam,2022,11,24.55,2.01,nóng bất thường
+VMM00048808,CAO BANG,Việt Nam,2022,11,21.98,2.06,nóng bất thường
+VMM00048825,HA DONG,Việt Nam,2022,11,25.37,2.17,nóng bất thường
+VMM00048838,MONG CAI,Việt Nam,2022,11,24.17,2.03,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2023,1,21.63,-2.03,lạnh bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2023,1,21.6,-2.14,lạnh bất thường
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2023,4,31.75,2.84,nóng bất thường
+LAU048352-1,NONGKHAI,Lào,2024,2,27.57,2.16,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2024,2,27.48,2.0,nóng bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2024,2,28.22,2.1,nóng bất thường
+CBU048462-1,ARANYAPRATHET,Campuchia,2024,4,33.54,2.77,nóng bất thường
+LAA00489555,PAKSE (BACK-UP),Lào,2024,4,34.38,3.08,nóng bất thường
+LAI0000VLLB,LUANG PHABANG INTL,Lào,2024,4,31.69,2.78,nóng bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2024,4,33.46,2.96,nóng bất thường
+LAI0000VLVT,WATTAY INTL,Lào,2024,4,32.33,2.35,nóng bất thường
+LAM00048953,SEKONG,Lào,2024,4,32.2,2.47,nóng bất thường
+LAU048352-1,NONGKHAI,Lào,2024,4,33.28,2.81,nóng bất thường
+THI0000VTBD,BANGKOK INTL,Thái Lan,2024,4,33.07,2.13,nóng bất thường
+THI0000VTCP,PHRAE,Thái Lan,2024,4,33.37,2.46,nóng bất thường
+THI0000VTPB,PHETCHABUN,Thái Lan,2024,4,32.66,2.06,nóng bất thường
+THI0000VTSG,KRABI,Thái Lan,2024,4,30.54,2.03,nóng bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2024,4,33.84,3.5,nóng bất thường
+THI0000VTUL,LOEI,Thái Lan,2024,4,31.11,2.3,nóng bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2024,4,32.67,2.54,nóng bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2024,4,33.82,3.38,nóng bất thường
+THI0000VTUV,ROI ET,Thái Lan,2024,4,33.33,3.34,nóng bất thường
+THM00048437,BURERAM,Thái Lan,2024,4,33.01,2.97,nóng bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2024,4,27.37,2.44,nóng bất thường
+VMI0000VVPB,PHUBAI,Việt Nam,2024,4,30.47,3.4,nóng bất thường
+VMM00048803,LAO CAI,Việt Nam,2024,4,28.57,2.87,nóng bất thường
+VMM00048808,CAO BANG,Việt Nam,2024,4,26.26,2.43,nóng bất thường
+VMM00048825,HA DONG,Việt Nam,2024,4,27.79,2.62,nóng bất thường
+VMM00048826,PHU LIEN,Việt Nam,2024,4,26.29,2.33,nóng bất thường
+VMM00048838,MONG CAI,Việt Nam,2024,4,26.4,2.39,nóng bất thường
+VMM00048839,BACH LONG VI,Việt Nam,2024,4,26.28,2.12,nóng bất thường
+VMM00048840,THANH HOA,Việt Nam,2024,4,27.4,2.63,nóng bất thường
+VMM00048848,DONG HOI,Việt Nam,2024,4,28.8,2.86,nóng bất thường
+VMU00vinh-1,VINH,Việt Nam,2024,4,29.24,3.58,nóng bất thường
+CBU048462-1,ARANYAPRATHET,Campuchia,2025,1,24.9,-2.08,lạnh bất thường
+LAI0000VLSK,SAVANNAKHET,Lào,2025,1,21.14,-2.33,lạnh bất thường
+LAI0000VLVT,WATTAY INTL,Lào,2025,1,20.48,-2.87,lạnh bất thường
+LAM00048953,SEKONG,Lào,2025,1,21.74,-2.31,lạnh bất thường
+LAU048352-1,NONGKHAI,Lào,2025,1,21.43,-2.33,lạnh bất thường
+THI0000VTCL,LAMPANG,Thái Lan,2025,1,21.04,-2.0,lạnh bất thường
+THI0000VTCP,PHRAE,Thái Lan,2025,1,20.95,-2.18,lạnh bất thường
+THI0000VTUI,SAKON NAKHON,Thái Lan,2025,1,21.01,-2.65,lạnh bất thường
+THI0000VTUL,LOEI,Thái Lan,2025,1,19.99,-2.46,lạnh bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2025,1,21.23,-2.52,lạnh bất thường
+THI0000VTUU,UBON RATCHATHANI,Thái Lan,2025,1,22.41,-2.02,lạnh bất thường
+THI0000VTUV,ROI ET,Thái Lan,2025,1,21.85,-2.13,lạnh bất thường
+THM00048437,BURERAM,Thái Lan,2025,1,21.87,-2.21,lạnh bất thường
+VMM00048848,DONG HOI,Việt Nam,2025,3,20.8,-2.18,lạnh bất thường
+VMU00vinh-1,VINH,Việt Nam,2025,3,20.23,-2.0,lạnh bất thường
+LAU048352-1,NONGKHAI,Lào,2025,11,24.48,-2.04,lạnh bất thường
+THI0000VTCL,LAMPANG,Thái Lan,2025,11,23.08,-2.4,lạnh bất thường
+THI0000VTUQ,NAKHON RATCHASIMA,Thái Lan,2025,11,23.18,-2.0,lạnh bất thường
+THM00048437,BURERAM,Thái Lan,2025,11,23.64,-2.16,lạnh bất thường
+VMI0000VVNB,NOIBAI INTL,Việt Nam,2025,11,21.0,-2.05,lạnh bất thường
+VMM00048825,HA DONG,Việt Nam,2025,11,20.86,-2.34,lạnh bất thường
+VMM00048803,LAO CAI,Việt Nam,2025,12,20.52,2.08,nóng bất thường
+VMM00048808,CAO BANG,Việt Nam,2025,12,17.7,2.03,nóng bất thường

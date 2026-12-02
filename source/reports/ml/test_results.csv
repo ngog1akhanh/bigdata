@@ -1,0 +1,5 @@
+﻿mo_hinh,MAE,RMSE,R2,skill_vs_persistence_%
+Persistence,0.745,1.012,0.849,0.0
+Climatology,1.033,1.399,0.711,-38.724
+Ridge,0.702,0.928,0.873,5.72
+HistGradientBoosting,0.671,0.882,0.885,9.926
